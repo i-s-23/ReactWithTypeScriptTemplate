@@ -34,8 +34,8 @@ importers:
         specifier: ^10.6.5
         version: 10.6.5(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(storybook@10.6.5(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1))
       '@storybook/addon-webpack5-compiler-swc':
-        specifier: ^4.0.3
-        version: 4.0.3(storybook@10.6.5(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1))(webpack@5.113.0)
+        specifier: ^4.0.6
+        version: 4.0.6(storybook@10.6.5(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1))(webpack@5.113.0)
       '@storybook/react-webpack5':
         specifier: ^10.6.5
         version: 10.6.5(@swc/core@1.16.1)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(postcss@8.5.26)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.5(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1))(supports-color@8.1.1)(typescript@7.0.2)(webpack-cli@7.3.1)
@@ -979,11 +979,11 @@ packages:
       '@types/react':
         optional: true
 
-  '@storybook/addon-webpack5-compiler-swc@4.0.3':
-    resolution: {integrity: sha512-REJZBArIBcqzxmhQY9R1br9hjfcFYdl4FeWD/okx1eRwPZkl49aUhTYqZPrA+MWXfKJkuuNQ5vnfSoR0c9HyvA==}
+  '@storybook/addon-webpack5-compiler-swc@4.0.6':
+    resolution: {integrity: sha512-46M3m93dG5jsxMJsL6Tf0pzZzd1MHW2tO86224xp9ouzn5Aq0LE/yoiNRS00YWf8g3P0pZyX+Ql7S5fL5nXhZw==}
     engines: {node: '>=18'}
     peerDependencies:
-      storybook: ^9.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0
+      storybook: ^0.0.0-0 || ^9.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
 
   '@storybook/builder-webpack5@10.6.5':
     resolution: {integrity: sha512-v5MsBGUS7NT3byrFJ+H3LWUkijMUK+o112gd2U2F/g6IEXgDPWnusSkvmDCcPN9rNLOGTp1h6/uksMN3FslJoQ==}
@@ -3838,10 +3838,13 @@ packages:
     resolution: {integrity: sha512-drKKsqvDBxVRn4ySU67iQ5nQBuo/1xyYeBfdhDde112PkqrS3+95KPnpDs5hFRcmrW+q6+gbyywYYYR14oWFtw==}
     engines: {node: '>= 16'}
     peerDependencies:
+      css-to-react-native: '>= 3.2.0'
       react: '>= 16.8.0'
       react-dom: '>= 16.8.0'
       react-native: '>= 0.68.0'
     peerDependenciesMeta:
+      css-to-react-native:
+        optional: true
       react-dom:
         optional: true
       react-native:
@@ -5088,7 +5091,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react-dom'
 
-  '@storybook/addon-webpack5-compiler-swc@4.0.3(storybook@10.6.5(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1))(webpack@5.113.0)':
+  '@storybook/addon-webpack5-compiler-swc@4.0.6(storybook@10.6.5(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1))(webpack@5.113.0)':
     dependencies:
       '@swc/core': 1.16.1
       storybook: 10.6.5(@types/react@19.3.0)(prettier@3.9.10)(react@19.3.1)
